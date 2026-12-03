@@ -32,6 +32,7 @@ INSERT INTO Users (Name, Email, Age) VALUES
     Write-Host "Data inserted into SQLite table!"
 
 }
+insert_data
 
 function get_data {
     Import-Module PSSQLite

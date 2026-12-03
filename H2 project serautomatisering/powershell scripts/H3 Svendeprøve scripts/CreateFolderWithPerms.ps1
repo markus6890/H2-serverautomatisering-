@@ -101,7 +101,7 @@ foreach ($FolderName in $FolderNames) {
         $dlRWGroup = Create-ADGroups -AccessType "RW" -AccessTypeFullName "Read Write"
         $dlRGroup = Create-ADGroups -AccessType "R" -AccessTypeFullName "Read"
 
-        # Check if Global groups exist (should be created once per OU)
+        # Check if Global groups exist (created once per OU)
         $globalRWGroup = "$OULocation-$OUName-G-RW"
         $globalRGroup = "$OULocation-$OUName-G-R"
 

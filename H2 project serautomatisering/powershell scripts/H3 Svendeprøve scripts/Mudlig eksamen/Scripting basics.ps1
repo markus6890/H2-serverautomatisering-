@@ -1,22 +1,24 @@
 function variables {
 
-    $string = "dette er text"
-    $int = 5
+    $string = "dette er "
+    $int = 5 + 5
     $double = 5.5
     $bool = $true
     $array = @("item1", "item2", "item3")
 
     Write-Host "String: $string"
     Write-Host "Integer: $int"
-    Write-Host "Float: $float"
+    Write-Host "double: $double"
     Write-Host "Boolean: $bool"
     Write-Host "Array: $array"
     Write-Host "First item in array: $($array[0])"
+$string = "hej "
+    Write-Host $string
 
 }
 
 function ifStatement {
-    $number = 10
+    $number = 4
 
     if ($number -gt 5) {
         Write-Host "$number is greater than 5"
@@ -56,6 +58,7 @@ function doLoopExample {
 
     } while ($count -le 5)
 }
+doLoopExample
 function whileLoopExample {
     $count = 1
 
@@ -71,6 +74,7 @@ function forloopExample {
         Write-Host "Iteration $i"
     }
 }
+
 function foreachLoopExample {
 
     $items = @("apple", "banana", "cherry")

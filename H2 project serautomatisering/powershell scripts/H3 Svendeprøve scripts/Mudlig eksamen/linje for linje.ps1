@@ -8,11 +8,11 @@ Write-Host $string
 Write-Host $string2
 Write-Host $string3
 
-
-
 function supersej {
     Write-Host "Jeg er super sej!"
 }
+supersej
+
 
 
 
