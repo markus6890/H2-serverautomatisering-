@@ -1,4 +1,6 @@
 $dsrmPwd = Read-Host "DSRM password" -AsSecureString
+$cred = Get-Credential
+$serverIP = Read-Host("Enter the server IP address")
 $session = New-PSSession -ComputerName $serverIP -Credential $cred -ErrorAction Stop
 $result = Invoke-Command -Session $session -ScriptBlock {
     param($domainName, $domainBiosName, $dsrmPwd)
@@ -55,7 +57,7 @@ $result = Invoke-Command -Session $session -ScriptBlock {
     Start-Service -Name IAS -ErrorAction SilentlyContinue
 
     return ($output -join "`n")
-} -ArgumentList "Lab.local", "LAB", $dsrmPwd
+} -ArgumentList "ZBH.local", "ZBH", $dsrmPwd
 Write-Host $result
 Remove-PSSession $session
 Restart-Computer -ComputerName $serverIP -Credential $cred -Wait -For PowerShell -Timeout 900 -Force
